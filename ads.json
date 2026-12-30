@@ -1,0 +1,24 @@
+{
+  "on": true,
+  "test": true,
+  "personalized": false,
+  "full_every_minutes": 30,
+  "unity_game_id": "",
+  "places": {
+    "home": [
+      { "company": "admob", "id": "ca-app-pub-3940256099942544/9214589741" }
+    ],
+    "tools": [
+      { "company": "admob", "id": "ca-app-pub-3940256099942544/9214589741" }
+    ],
+    "speed": [
+      { "company": "admob", "id": "ca-app-pub-3940256099942544/9214589741" }
+    ],
+    "usage": [
+      { "company": "admob", "id": "ca-app-pub-3940256099942544/9214589741" }
+    ],
+    "full": [
+      { "company": "admob", "id": "ca-app-pub-3940256099942544/1033173712" }
+    ]
+  }
+}
